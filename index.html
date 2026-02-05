@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💗 happy birthday 💗</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/favicon.ico" />
+
+    <!-- Tailwind + DaisyUI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.6.0/dist/full.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <style>
+
+          :root {
+            --pink-bg: #fff1f5;
+            --pink-card: #ffe4ec;
+            --pink-border: #f7b7c9;
+            --pink-text: #c94a6a;
+          }
+
+          body {
+            background: linear-gradient(180deg, #fff5f8, #ffe6ee);
+            font-family: 'Georgia', serif;
+          }
+
+          /* CARTA GALERÍA */
+          .love-card {
+            background: linear-gradient(180deg, #fff7fb, #ffe8f0);
+            border: 2px solid var(--pink-border);
+            border-radius: 22px;
+            padding: 14px;
+            box-shadow: 0 18px 35px rgba(201, 74, 106, 0.18);
+            cursor: pointer;
+            transition: all 0.45s ease;
+            position: relative;
+            overflow: hidden;
+          }
+
+          .love-card:hover {
+            transform: translateY(-6px) scale(1.03);
+          }
+
+          .love-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 16px;
+          }
+
+          .secret-message {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, #fff0f6, #ffd9e6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            opacity: 0;
+            transform: scale(0.95);
+            transition: all 0.4s ease;
+            color: var(--pink-text);
+          }
+
+          .love-card.open .secret-message {
+            opacity: 1;
+            transform: scale(1);
+          }
+
+          .secret-message::before {
+            content: "🧸";
+            position: absolute;
+            top: 14px;
+            right: 18px;
+            font-size: 1.5rem;
+          }
+
+          /* Corazones flotantes */
+          .heart {
+            position: fixed;
+            font-size: 18px;
+            pointer-events: none;
+            opacity: 0.8;
+          }
+          /* CONTORNO ROSA METÁLICO */
+      .metallic-pink {
+        position: relative;
+        border-radius: 1.5rem;
+        background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,240,246,0.85));
+        z-index: 1;
+      }
+
+      .metallic-pink::before {
+        content: "";
+        position: absolute;
+        inset: -2px;
+        border-radius: inherit;
+        background: linear-gradient(
+          135deg,
+          #ffd1dc,
+          #f8a1b6,
+          #ffdbe6,
+          #f59cb4,
+          #ffe6ee
+        );
+        z-index: -1;
+        box-shadow: 0 0 12px rgba(247, 183, 201, 0.8);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="max-w-5xl mx-auto p-6">
+      <!-- HEADER -->
+      <header
+        class="bg-white/70 backdrop-blur p-6 rounded-3xl shadow-xl metallic-pink border border-pink-200 text-center mt-10"
+        data-aos="fade-down"
+      >
+        <h1 class="text-4xl font-bold text-pink-500">
+          💖 FELICES VEINTIÚN AÑOS 💖
+        </h1>
+        <p class="mt-3 text-pink-600 opacity-80">
+          Esta cartita es solo una pequeña forma de recordarte cuánto te amo, y
+          de lo feliz que estoy de tenerte a mi lado 💝
+        </p>
+
+        <button
+          id="musicBtn"
+          class="mt-5 px-6 py-3 rounded-2xl bg-pink-300 text-white font-bold shadow-lg hover:scale-105 transition"
+        >
+          🎶 Tu eres la cuasa de mi EUPHORIA
+        </button>
+      </header>
+
+      <!-- CARTA PRINCIPAL -->
+      <section class="mt-14 metallic-pink p-8 shadow-xl" data-aos="zoom-in">
+        <h2 class="text-3xl text-pink-500 font-bold mb-4">
+          Para ti, con todo mi corazón 💌
+        </h2>
+        <p class="text-pink-700 leading-relaxed font-light text-justify">
+          Desde el momento en que llegaste a mi vida, todo comenzó a sentirse
+          más suave, más bello y profundamente lleno de amor. Tu sonrisa se
+          convirtió en mi lugar favorito, tus abrazos en mi refugio, y tu amor
+          en el regalo más valioso que he recibido. Gracias a ti puedo decir,
+          con absoluta sinceridad, que hoy conozco lo que es el amor verdadero.
+          A tu lado he aprendido a ser una mejor persona con el paso de los
+          meses, creciendo y aprendiendo juntos. Aunque llevamos relativamente
+          poco tiempo de conocernos, quiero agradecerte por cada instante
+          compartido, por cada momento lleno de amor, felicidad y aprendizaje.
+          Gracias por absolutamente todo, mi niña hermosa. Te amo más de lo que
+          las palabras pueden expresar, y aunque sé que no siempre bastan para
+          demostrar lo que siento, espero que el tiempo los meses y los años que
+          tenga la fortuna de estar a tu lado me alcance para demostrártelo con
+          hechos. Hoy celebras 21 años de vida, amor, y es algo de lo que debes
+          sentirte profundamente orgullosa. La vida no siempre es sencilla, pero
+          sé que tienes la fortaleza necesaria para enfrentarla y superarla,
+          porque ya lo has demostrado. Me llena de orgullo poder decir que mi
+          novia es estudiante de ingeniería y, además, forma parte de una de las
+          mejores casas de estudio de nuestro país. Confío plenamente en ti y en
+          que concluirás tu carrera con éxito. Quiero que sepas que siempre
+          estaré a tu lado, apoyándote en todo momento.
+          <br /><br />
+          Gracias por existir, por ser tú, por amarme como lo haces. Prometo
+          cuidarte, apoyarte y amarte día con día 💗
+          <br /><br />
+          Con todo mi amor, <strong>Tu Rodri</strong>.
+        </p>
+      </section>
+
+      <!-- GALERÍA CARTAS -->
+      <section class="mt-16 metallic-pink p-8" data-aos="flip-left">
+        <h2 class="text-4xl text-center font-bold text-pink-500 mb-10">
+          💕 I LOVE YOU 💕
+        </h2>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto1.jpg" />
+            <div class="secret-message">
+              <p>
+                Te pienso sin hacer ruido, como la luz piensa al alba. No te
+                nombro, y ya estás, no te busco, y ya me alcanzas. Eres calma
+                cuando el mundo se me cae de las manos, eres hogar sin paredes y
+                abrazo sin horario. 💗
+              </p>
+            </div>
+          </div>
+
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto2.jpg" />
+            <div class="secret-message">
+              <p>
+                Si el amor tuviera nombre, llevaría el tuyo escrito con tinta
+                hecha de suspiros y papel de eternidad. Porque amarte no es
+                promesa, es destino que acepté, es elegirte cada día sin
+                necesidad de huir. 🧸
+              </p>
+            </div>
+          </div>
+
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto3.jpg" />
+            <div class="secret-message">
+              <p>
+                Te amo porque en tus ojos aprendí a descansar, y porque incluso
+                en silencio me sabes amar. 💖
+              </p>
+            </div>
+          </div>
+
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto4.jpg" />
+            <div class="secret-message">
+              <p>
+                Eres la casualidad más hermosa que el universo se atrevió a
+                crear. El latido que no pedí, pero que mi alma necesitaba. 💝
+              </p>
+            </div>
+          </div>
+
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto5.jpg" />
+            <div class="secret-message">
+              <p>
+                Te amo sin hacer ruido, pero con el alma entera, como se ama lo
+                verdadero, sin miedo y sin medida. 💗
+              </p>
+            </div>
+          </div>
+
+          <div class="love-card" onclick="toggleCard(this)">
+            <img src="assets/foto6.jpg" />
+            <div class="secret-message">
+              <p>
+                No eres parte de mi vida, eres mi vida creciendo. Eres el sueño
+                despierto que mi corazón eligió. 🌸
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL -->
+      <section
+        class="mt-16 metallic-pink text-center p-8 shadow"
+        data-aos="fade-up"
+      >
+        <h2 class="text-3xl font-bold text-pink-500">Gracias por existir 💗</h2>
+        <p class="mt-3 text-pink-600 text-justify opacity-80">
+          Fernanda, desde que llegaste a mi vida, todo cambió de una forma que
+          jamás imaginé. Contigo aprendí que el amor no solo se siente, también
+          se vive, se cuida y se agradece cada día. Tu sonrisa ilumina incluso
+          mis días más grises, tus abrazos se han convertido en mi refugio
+          favorito y tu amor es, sin duda, el regalo más hermoso que la vida me
+          ha dado. Gracias a ti hoy entiendo lo que significa amar de verdad. A
+          tu lado he aprendido a ser mejor persona, a crecer, a tener paciencia
+          y a creer más en mí y en lo que somos. Aunque el tiempo que llevamos
+          juntos pueda parecer poco, ha sido suficiente para darme cuenta de
+          todo lo que vales y de lo profundamente importante que eres en mi
+          vida. Cada momento contigo ha estado lleno de amor, felicidad y
+          aprendizaje, y por todo eso te estaré eternamente agradecido. Te amo
+          más de lo que las palabras pueden expresar, Fernanda. Mi amor por ti
+          va más allá de lo que puedo decir o escribir; vive en cada
+          pensamiento, en cada latido y en cada deseo de construir un futuro a
+          tu lado. Espero que los meses y años que la vida nos regale juntos me
+          alcancen para demostrarte, con hechos, todo el amor que siento por ti.
+          Hoy celebras 21 años de vida, amor, y debes sentirte profundamente
+          orgullosa de todo lo que eres y de todo lo que has logrado. La vida no
+          siempre es sencilla, pero tú tienes una fortaleza admirable y una
+          capacidad inmensa para superar cualquier obstáculo; ya lo has
+          demostrado y sé que seguirás haciéndolo. Me llena de orgullo decir que
+          mi novia es estudiante de ingeniería, una mujer inteligente, dedicada
+          y valiente, que forma parte de una de las mejores casas de estudio de
+          nuestro país. Confío plenamente en ti, en tus sueños y en tu futuro, y
+          quiero que sepas que siempre estaré aquí para apoyarte, acompañarte y
+          amarte en cada paso del camino que estamos formando juntitos 💝.
+        </p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="mt-12 text-center opacity-60">
+        <small
+          >Con todo mi amor, para ti Fernanda, te amo tanto mi niña hermosa,
+          att: Rodrigo 💖</small
+        >
+      </footer>
+    </div>
+
+    <!-- AUDIO -->
+    <audio id="bgMusic" loop>
+      <source src="assets/JUNGKOOK-EUPHORIA.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({ duration: 900, once: true });
+
+      function toggleCard(card) {
+        card.classList.toggle("open");
+      }
+
+      const music = document.getElementById("bgMusic");
+      const btn = document.getElementById("musicBtn");
+
+      btn.onclick = () => {
+        if (music.paused) {
+          music.play();
+          btn.textContent = "⏸ Pausar música";
+        } else {
+          music.pause();
+          btn.textContent = "🎶 Reproducir música";
+        }
+      };
+
+      // Corazones flotantes
+      setInterval(() => {
+        const h = document.createElement("div");
+        h.className = "heart";
+        h.textContent = "💝";
+        h.style.left = Math.random() * 100 + "vw";
+        h.style.top = "100vh";
+        h.style.fontSize = 14 + Math.random() * 24 + "px";
+        document.body.appendChild(h);
+
+        h.animate(
+          [
+            { transform: "translateY(0)", opacity: 1 },
+            { transform: "translateY(-120vh)", opacity: 0 },
+          ],
+          {
+            duration: 4000,
+            easing: "ease-out",
+          },
+        );
+
+        setTimeout(() => h.remove(), 4000);
+      }, 1200);
+    </script>
+  </body>
+</html>
